@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Lox</title>
+  </head>
+  <body>
+    <main id="home" class="home">
+      <h1 class="title">Lox</h1>
+
+      <div class="stage">
+        <img class="mascot" src="/images/mascot.png" alt="Lox mascot" />
+        <button class="btn btn-play" data-action="play">Play</button>
+      </div>
+
+      <nav class="menu">
+        <button class="btn btn-small" data-action="signup">Sign up</button>
+        <button class="btn btn-small" data-action="score">My score</button>
+        <button class="btn btn-small" data-action="about">About us</button>
+        <button class="btn btn-small" data-action="donate">Donate</button>
+      </nav>
+    </main>
+
+    <section id="game-screen" class="game-screen hidden">
+      <canvas id="game-canvas" class="game-canvas"></canvas>
+      <button class="btn btn-small btn-back" data-action="home">Home</button>
+
+      <div id="game-over" class="game-over hidden">
+        <h2>Game over</h2>
+        <p>Score: <span id="final-score">0</span></p>
+        <p>Best: <span id="best-score">0</span></p>
+        <button class="btn btn-play btn-again" data-action="again">Play again</button>
+        <button class="btn btn-small" data-action="home">Home</button>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
